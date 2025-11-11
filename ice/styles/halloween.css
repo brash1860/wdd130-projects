@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&display=swap');
+body{
+    margin  : 0 auto;
+    background-color: orange;
+}
+#wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: rgb(255, 232, 27);
+}
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+li {
+    color:orange;
+    font-size: 25px;
+    font-family: "Pirata One", system-ui;;
+    list-style: none;
+    padding: 30px;
+    margin: 10px;
+}
+li:hover{
+    color: black;
+}
+h1 {
+    
+    grid-column: 1/4;
+    text-align: center;
+}
+img {
+    grid-column: 1/4;
+    margin: 20px auto;
+    border-radius: 50%;
+    display:flex;
+    justify-content: center;
+}
+main {
+    display: grid;
+    grid-template-columns:repeat(3,1fr) ;
+}
+section {
+    color:rgb(255, 111, 0);
+    padding: 40px;
+    text-align: center;
+    background-color: black;
+    border-radius: 50%;
+    margin: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(230,150,1);
+}
